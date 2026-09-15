@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a0e1a,60:0f1a35,100:2AA9FF&height=220&section=header&text=Sabin%20Pant&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=Backend%20Engineer%20%E2%80%94%20Always%20learning.%20Always%20building.&descAlignY=60&descSize=17&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a0e1a,60:0f1a35,100:2AA9FF&height=220&section=header&text=Sabin%20Pant&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=Always%20learning.%20Always%20improving.&descAlignY=60&descSize=17&animation=fadeIn" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=2AA9FF&center=true&vCenter=true&multiline=false&repeat=true&width=600&lines=Backend+Architecture+%7C+Distributed+Systems;Java+%2F+NestJS+%2F+Node.js+%2F+PostgreSQL;5%C3%97+AWS+Certified+%7C+Cloud+Infrastructure;Building+things+that+don%27t+break+in+production)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=2AA9FF&center=true&vCenter=true&multiline=false&repeat=true&width=600&lines=Backend+architecture+and+distributed+systems;Java+%2F+NestJS+%2F+Node.js+%2F+PostgreSQL;AWS+certified+%7C+Cloud+infrastructure;Building+systems+people+can+rely+on)](https://git.io/typing-svg)
 
 <br/>
 
@@ -16,106 +16,105 @@
 
 ---
 
-## `whoami`
+## About me
 
 ```typescript
 const sabin: Developer = {
-  location:      "Kathmandu, Nepal 🇳🇵",
-  education:     "BHons Computing — Islington College × London Metropolitan University",
-  certifications: ["AWS Cloud Foundations", "AWS Data Engineering", "AWS ML Foundations",
-                   "AWS ML for NLP", "AWS Generative AI Foundations"],
-  currentlyBuilding: "Nebula — Virtual NEPSE Stock Trading & Learning Platform",
-  philosophy:    "System design first. Code second. Ship something that lasts.",
-  interests:     ["Backend Architecture", "Distributed Systems", "B2B Product Design"],
+  location: "Kathmandu, Nepal",
+  philosophy: "Design carefully, build clearly, and ship work that lasts.",
+  interests: [
+    "Backend Architecture",
+    "Distributed Systems",
+    "B2B Product Design",
+  ],
 };
 ```
 
-> Honestly? I just wanted to build a game. That rabbit hole led me through C/C++, then Java, and somehow I ended up obsessed with backend systems instead. Turns out I like the plumbing more than the graphics.
+> I started with a simple goal: build a game. That led me through C and C++, then Java, and eventually into backend engineering. I found I enjoyed designing the systems behind the experience just as much as the experience itself.
 >
-> These days my thing is making sure code that works on my laptop also works when real people are hammering it at 2am. No surprises in prod, please.
+> Today, I focus on backend architecture, data, and cloud infrastructure. I care about code that remains understandable under pressure and keeps working when real users arrive.
 
 ---
 
-## 📊 GitHub at a Glance
+## GitHub at a Glance
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SabinPant&bg_color=0d1117&color=2AA9FF&line=2AA9FF&point=ffffff&area=true&area_color=2AA9FF&hide_border=false&border_color=2AA9FF&theme=github-compact" width="95%" />
+<a href="https://github.com/SabinPant">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SabinPant&theme=github_dark" width="49%" />
+</a>
+<a href="https://github.com/SabinPant?tab=repositories">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SabinPant&theme=github_dark" width="49%" />
+</a>
+
+<br/>
+
+<a href="https://github.com/SabinPant">
+  <img src="https://streak-stats.demolab.com?user=SabinPant&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2AA9FF&fire=FFB86B&currStreakLabel=2AA9FF" width="95%" />
+</a>
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## Tools I use
 
 <div align="center">
 
-### Languages & Backend Runtime
-<img src="https://skillicons.dev/icons?i=java,nodejs,python,cpp,typescript,javascript&theme=dark" />
+### Languages and runtime
 
-### Frameworks & Architecture
+<img src="https://skillicons.dev/icons?i=java,nodejs,python,cpp,typescript,dotnet,csharp&theme=dark" />
+
+### Frameworks and architecture
+
 <img src="https://skillicons.dev/icons?i=spring,nestjs,express,react,nextjs,tailwind&theme=dark" />
 
-### Databases, Caching & Queues
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma&theme=dark" />
+### Data and storage
 
-### Cloud, Infra & Tooling
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
+
+### Cloud and tooling
+
 <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,vscode&theme=dark" />
 
-### Design & Workflow
+### Design and workflow
+
 <img src="https://skillicons.dev/icons?i=figma,postman,linux&theme=dark" />
 
 </div>
 
 ---
 
-## 🏗️ How I Build
+## Currently exploring
 
-> Before a single line is committed on any serious build, I work through:
+> I am expanding my knowledge in AI and machine learning, with a focus on understanding how these tools can solve real problems and improve the products I build.
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│  PHASE 1 — DESIGN                                           │
-│                                                             │
-│  01  Actor Definition      Who uses it, what they can do,   │
-│                             what they absolutely cannot     │
-│                                                             │
-│  02  Schema Design         Tables, relations, indexes,      │
-│                             constraints — decided upfront   │
-│                                                             │
-│  03  Edge Case Analysis    Concurrency, race conditions,    │
-│                             failure states, data integrity  │
-│                                                             │
-│  04  Architecture          Layer separation, shared utils,  │
-│                             error handling, security model  │
-├─────────────────────────────────────────────────────────────┤
-│  PHASE 2 — BUILD                                            │
-│                                                             │
-│  05  Production Readiness  Env parity, graceful shutdown,   │
-│                             health checks, deploy pipeline  │
-└─────────────────────────────────────────────────────────────┘
-```
+| Area             | What I am learning                                                     |
+| :--------------- | :--------------------------------------------------------------------- |
+| Machine learning | Building a stronger foundation in models, training, and evaluation     |
+| AI engineering   | Exploring how AI features can fit naturally into reliable applications |
+| Applied learning | Turning new ideas into small experiments and practical projects        |
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 <div align="center">
 
-| Certification | Issued By | Domain |
-|:-------------|:----------|:------:|
-| AWS Academy Graduate — Cloud Foundations | Amazon Web Services | ☁️ Cloud |
-| AWS Academy Graduate — Data Engineering | Amazon Web Services | 📊 Data |
-| AWS Academy Graduate — Machine Learning Foundations | Amazon Web Services | 🤖 ML |
-| AWS Academy Graduate — Machine Learning for NLP | Amazon Web Services | 🗣️ NLP |
-| AWS Academy Graduate — Generative AI Foundations | Amazon Web Services | ✨ GenAI |
-| UI/UX with Figma — Web Design & Prototyping | Islington College | 🎨 Design |
+| Certification                                      | Issued By           |      Domain      |
+| :------------------------------------------------- | :------------------ | :--------------: |
+| AWS Academy Graduate: Cloud Foundations            | Amazon Web Services |      Cloud       |
+| AWS Academy Graduate: Data Engineering             | Amazon Web Services |       Data       |
+| AWS Academy Graduate: Machine Learning Foundations | Amazon Web Services | Machine learning |
+| AWS Academy Graduate: Machine Learning for NLP     | Amazon Web Services |       NLP        |
+| AWS Academy Graduate: Generative AI Foundations    | Amazon Web Services |  Generative AI   |
+| UI/UX with Figma: Web Design and Prototyping       | Islington College   |      Design      |
 
 </div>
 
 ---
 
-## 📈 Contribution Summary
+## Contribution summary
 
 <div align="center">
 
@@ -128,7 +127,7 @@ const sabin: Developer = {
 
 ---
 
-## 📫 Connect
+## Connect
 
 <div align="center">
 
@@ -142,7 +141,7 @@ const sabin: Developer = {
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Design%20first.%20Build%20second.%20Ship%20something%20that%20lasts.&author=Sabin%20Pant" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Design%20carefully.%20Build%20clearly.%20Ship%20work%20that%20lasts.&author=Sabin%20Pant" />
 
 </div>
 
@@ -152,6 +151,6 @@ const sabin: Developer = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2AA9FF,50:0f1a35,100:0d1117&height=120&section=footer&animation=fadeIn" />
 
-<sub>Designed with intention · Built for production · Maintained with care</sub>
+<sub>Always learning. Always improving. Building with care.</sub>
 
 </div>
