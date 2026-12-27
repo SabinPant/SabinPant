@@ -37,8 +37,8 @@ I'm taking my interest in AI, machine learning, and data science further through
 ### Tools I like working with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,dotnet,nodejs,python,ts,fastapi,nextjs,sklearn,postgres,mysql,mongodb,redis,aws,docker,git&theme=dark&perline=5" />
-  <img src="https://skillicons.dev/icons?i=java,dotnet,nodejs,python,ts,fastapi,nextjs,sklearn,postgres,mysql,mongodb,redis,aws,docker,git&theme=light&perline=5" alt="Java, .NET, Node.js, Python, TypeScript, FastAPI, Next.js, scikit-learn, PostgreSQL, MySQL, MongoDB, Redis, AWS, Docker, Git" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg" />
+  <img src="./assets/tools-light.svg" alt="Java, .NET, Node.js, Python, TypeScript, FastAPI, Next.js, scikit-learn, PostgreSQL, MySQL, MongoDB, Redis, AWS, Docker, Git" />
 </picture>
 
 ### Away from the keyboard
