@@ -1,156 +1,46 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/banner-dark-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-light-still.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <img width="100%" src="./assets/banner-light.svg" alt="Sabin Pant, backend developer. An illustration of a database, a neural network, and an API passing data between them." />
+</picture>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a0e1a,60:0f1a35,100:2AA9FF&height=220&section=header&text=Sabin%20Pant&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=Always%20learning.%20Always%20improving.&descAlignY=60&descSize=17&animation=fadeIn" />
+<p align="center">
+  <a href="https://sabinpant.com.np/"><b>Portfolio</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/sabinpant/"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:sabinpant100@gmail.com"><b>Email</b></a>
+</p>
 
-<br/>
+Hi, I'm Sabin, a backend developer. I got into programming because I wanted to build a game. That took me through C and C++, then Java, and eventually to the backend, where I found I enjoyed designing the systems behind an experience just as much as the experience itself.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=2AA9FF&center=true&vCenter=true&multiline=false&repeat=true&width=600&lines=Backend+architecture+and+distributed+systems;Java+%2F+NestJS+%2F+Node.js+%2F+PostgreSQL;AWS+certified+%7C+Cloud+infrastructure;Building+systems+people+can+rely+on)](https://git.io/typing-svg)
+### What I like to do
 
-<br/>
+- **Build APIs** and the services behind applications, mostly with Java, .NET, and Node.js.
+- **Design databases** that are well structured and easy to work with.
+- **Connect the pieces.** I enjoy understanding how services fit together and how data moves through an application.
+- **Write clear code** that is reliable and easy to maintain.
+- **Work with data** in Python, and find where machine learning can solve real problems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sabinpant/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sabinpant100@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2AA9FF?style=flat-square&logo=vercel&logoColor=white)](https://sabinpant.com.np/)
+### What I'm learning right now
 
-</div>
+I'm taking my interest in AI, machine learning, and data science further through research and hands-on practice. Some of the topics I'm working through:
 
----
+- **Machine learning models:** linear regression, logistic regression, and Naive Bayes (Bernoulli and multinomial).
+- **Text features:** turning text into data a model can use, with word counts and TF-IDF.
+- **Model evaluation:** training and test splits, accuracy, precision, recall, and F1 score.
+- **AI algorithms:** search algorithms, and game-playing methods such as minimax with alpha-beta pruning.
 
-## About me
+### Tools I like working with
 
-```typescript
-const sabin: Developer = {
-  location: "Kathmandu, Nepal",
-  philosophy: "Design carefully, build clearly, and ship work that lasts.",
-  interests: [
-    "Backend Architecture",
-    "Distributed Systems",
-    "B2B Product Design",
-  ],
-};
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,dotnet,nodejs,python,ts,fastapi,nextjs,sklearn,postgres,mysql,mongodb,redis,aws,docker,git&theme=dark&perline=5" />
+  <img src="https://skillicons.dev/icons?i=java,dotnet,nodejs,python,ts,fastapi,nextjs,sklearn,postgres,mysql,mongodb,redis,aws,docker,git&theme=light&perline=5" alt="Java, .NET, Node.js, Python, TypeScript, FastAPI, Next.js, scikit-learn, PostgreSQL, MySQL, MongoDB, Redis, AWS, Docker, Git" />
+</picture>
 
-> I started with a simple goal: build a game. That led me through C and C++, then Java, and eventually into backend engineering. I found I enjoyed designing the systems behind the experience just as much as the experience itself.
->
-> Today, I focus on backend architecture, data, and cloud infrastructure. I care about code that remains understandable under pressure and keeps working when real users arrive.
+### Away from the keyboard
 
----
-
-## GitHub at a Glance
-
-<div align="center">
-
-<a href="https://github.com/SabinPant">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SabinPant&theme=github_dark" width="49%" />
-</a>
-<a href="https://github.com/SabinPant?tab=repositories">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SabinPant&theme=github_dark" width="49%" />
-</a>
-
-<br/>
-
-<a href="https://github.com/SabinPant">
-  <img src="https://streak-stats.demolab.com?user=SabinPant&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2AA9FF&fire=FFB86B&currStreakLabel=2AA9FF" width="95%" />
-</a>
-
-</div>
-
----
-
-## Tools I use
-
-<div align="center">
-
-### Languages and runtime
-
-<img src="https://skillicons.dev/icons?i=java,nodejs,python,cpp,typescript,dotnet,csharp&theme=dark" />
-
-### Frameworks and architecture
-
-<img src="https://skillicons.dev/icons?i=spring,nestjs,express,react,nextjs,tailwind&theme=dark" />
-
-### Data and storage
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
-
-### Cloud and tooling
-
-<img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,vscode&theme=dark" />
-
-### Design and workflow
-
-<img src="https://skillicons.dev/icons?i=figma,postman,linux&theme=dark" />
-
-</div>
-
----
-
-## Currently exploring
-
-> I am expanding my knowledge in AI and machine learning, with a focus on understanding how these tools can solve real problems and improve the products I build.
-
-| Area             | What I am learning                                                     |
-| :--------------- | :--------------------------------------------------------------------- |
-| Machine learning | Building a stronger foundation in models, training, and evaluation     |
-| AI engineering   | Exploring how AI features can fit naturally into reliable applications |
-| Applied learning | Turning new ideas into small experiments and practical projects        |
-
----
-
-## Certifications
-
-<div align="center">
-
-| Certification                                      | Issued By           |      Domain      |
-| :------------------------------------------------- | :------------------ | :--------------: |
-| AWS Academy Graduate: Cloud Foundations            | Amazon Web Services |      Cloud       |
-| AWS Academy Graduate: Data Engineering             | Amazon Web Services |       Data       |
-| AWS Academy Graduate: Machine Learning Foundations | Amazon Web Services | Machine learning |
-| AWS Academy Graduate: Machine Learning for NLP     | Amazon Web Services |       NLP        |
-| AWS Academy Graduate: Generative AI Foundations    | Amazon Web Services |  Generative AI   |
-| UI/UX with Figma: Web Design and Prototyping       | Islington College   |      Design      |
-
-</div>
-
----
-
-## Contribution summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SabinPant&theme=github_dark" width="95%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SabinPant&theme=github_dark" width="46%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SabinPant&theme=github_dark" width="46%"/>
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sabinpant/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:sabinpant100@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Design%20carefully.%20Build%20clearly.%20Ship%20work%20that%20lasts.&author=Sabin%20Pant" />
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2AA9FF,50:0f1a35,100:0d1117&height=120&section=footer&animation=fadeIn" />
-
-<sub>Always learning. Always improving. Building with care.</sub>
-
-</div>
+I like exploring quiet nature spots, walking trails, and finding waterfalls. I also enjoy trying new dishes and learning about the cultures behind them, playing Mobile Legends now and then, and listening to lo-fi when I want to focus.
